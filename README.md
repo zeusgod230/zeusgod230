@@ -1,52 +1,29 @@
 <div align="center">
-  <img src="https://files.catbox.moe/wsksvw.jpg" width="135" alt="Anshraj Gupta" />
+  <img src="https://files.catbox.moe/wsksvw.jpg" width="115" alt="Anshraj Gupta" />
 
   <h1>Anshraj Gupta</h1>
-
-  <p>
-    <b>AI / ML Developer</b> · Full-Stack Developer
-  </p>
 
   <p>
     <a href="https://github.com/zeusgod230">
       <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
     </a>
-    <a href="https://www.linkedin.com/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-    </a>
   </p>
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=450&lines=Exploring+Machine+Learning;Building+with+Python+%26+C%2B%2B;Turning+ideas+into+software" alt="Typing SVG" />
 </div>
 
----
-
-### About
-
-Second-year B.Tech student at ITM University, Gwalior.
-
-Interested in machine learning, deep learning, computer vision, and building software that solves practical problems.
-
-### Technologies
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,react,nodejs,pytorch,postgres,git,docker&theme=dark" />
-</div>
+Second-year B.Tech student building AI/ML applications and full-stack products with Python, C++, JavaScript and modern development tools. Interested in Machine Learning and Software Engineering opportunities.
 
 ### Selected Work
 
-| Project | Overview |
-|:--|:--|
-| **DrugNet** | Graph neural networks for drug toxicity prediction |
-| **Plant Disease Classification** | Deep learning for plant disease recognition |
-| **Kotono** | AI-powered Japanese learning application |
+- **[DrugNet](https://github.com/zeusgod230)** — Graph neural network-based drug toxicity prediction.
+- **[Plant Disease Classification](https://github.com/zeusgod230)** — Deep learning for plant disease recognition using agricultural image datasets.
+- **[Kotono](https://github.com/zeusgod230)** — AI-powered Japanese learning application with visual recognition and learning features.
 
-### Currently Exploring
+### Tools
 
-`Deep Learning` · `Computer Vision` · `LLMs` · `Software Engineering`
-
----
-
-<div align="center">
-  <sub>Build with curiosity. Improve with every iteration.</sub>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,react,nodejs,pytorch,postgres,git,docker&theme=dark" />
 </div>
+
+### Contact
+
+[GitHub](https://github.com/zeusgod230) · LinkedIn (add your profile) · Email (add your public email)
